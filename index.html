@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>محمود فايد | مراجع أول وأخصائي ضريبة القيمة المضافة، السعودية</title>
+<title>محمود فايد | مراجع حسابات أول ومستشار زكوي وضريبي، السعودية</title>
 <meta name="description" content="محمود فايد، مراجع أول وأخصائي ضريبة قيمة مضافة معتمد من SOCPA وحاصل على دبلوم ACCA في IFRS: إقرارات زكاة وضريبة دخل وقيمة مضافة واستقطاع ومراجعة قوائم مالية في الدمام.">
 <meta property="og:title" content="محمود فايد | مراجع أول وأخصائي ضريبة القيمة المضافة">
 <meta property="og:image" content="photo.jpg">
@@ -11,7 +11,7 @@
 <link rel="icon" href="photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f1ebe0;--bg2:#faf6ee;--ink:#0f1b3d;--muted:#5b6275;--gold:#b88a2e;--gold2:#d4a84b;--line:#ddd3bf;--r:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -56,7 +56,7 @@ h1{font-size:clamp(38px,6vw,62px);line-height:1.15;font-weight:800}
 .stat{padding:34px 26px;border-inline-start:1px solid var(--line)}
 .stat:first-child{border-inline-start:0}
 .stat .n{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(46px,6vw,68px);line-height:1;direction:ltr;text-align:right;color:var(--ink)}
-.stat .n i{font-style:normal;color:var(--gold)}
+.stat .n i{font-style:normal;color:var(--ink)}.stat .n i:last-child{color:var(--gold)}
 .stat p{color:var(--muted);font-size:15px;margin-top:10px}
 @media(max-width:800px){.stats .wrap{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-inline-start:0}.stat{border-bottom:1px solid var(--line)}}
 /* cards */
@@ -75,16 +75,17 @@ h1{font-size:clamp(38px,6vw,62px);line-height:1.15;font-weight:800}
 .job li{margin-inline-start:20px;color:var(--muted);font-size:15.5px}
 @media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
 /* certs */
-.certs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .cert{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;cursor:zoom-in;transition:.25s;text-align:center}
 .cert:hover{border-color:var(--gold2);box-shadow:0 14px 34px rgba(184,138,46,.16)}
-.cert img{border-radius:10px;width:100%;height:300px;object-fit:contain;background:var(--bg2)}
+.cert img{border-radius:10px;width:100%;height:230px;object-fit:contain;background:var(--bg2)}
 .cert h3{margin-top:12px;font-size:17px}.cert p{color:var(--muted);font-size:14px}
-@media(max-width:700px){.certs{grid-template-columns:1fr}}
+@media(max-width:960px){.certs{grid-template-columns:1fr 1fr}}@media(max-width:600px){.certs{grid-template-columns:1fr}}
 dialog{border:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
 dialog::backdrop{background:rgba(15,27,61,.82)}
 dialog img{max-height:90vh;border-radius:12px;background:#fff}
 /* cta */
+.pimg{border-radius:10px;margin-bottom:12px;width:100%;max-height:220px;object-fit:cover}.pt{white-space:pre-wrap}.pd{display:block;color:var(--muted);font-size:12.5px;margin-top:8px}#pform{max-width:680px;margin-bottom:26px;padding:20px;background:#fff;border:1px dashed var(--gold2);border-radius:var(--r)}#pform[hidden]{display:none}.vis{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-bottom:10px}.vis b{color:var(--gold2);font-size:17px}
 .cta{background:linear-gradient(135deg,var(--ink),#1c2c5e);color:#fff;text-align:center}
 .cta h2{color:#fff}.cta h2::after{margin-inline:auto}.cta p{color:#d9d3c3;margin-bottom:24px}
 /* comments + forms */
@@ -95,7 +96,7 @@ input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);
 input:focus,select:focus,textarea:focus{outline:2px solid var(--gold2);border-color:transparent}
 textarea{min-height:110px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.hp{position:absolute;left:-9999px}
+.hp{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
 .cm{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
 .cm b{color:var(--ink)}.cm time{color:var(--muted);font-size:12.5px;margin-inline-start:8px}
 .cm p{margin:4px 0;white-space:pre-wrap}
@@ -107,12 +108,49 @@ textarea{min-height:110px;resize:vertical}
 footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font-size:14px}
 .wa{position:fixed;bottom:20px;inset-inline-start:20px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:40}
 .wa svg{width:28px;fill:#fff}
+[hidden]{display:none!important}
+.card,.cert,.stat,.pc{position:relative;transition:transform .2s ease-out,border-color .25s,box-shadow .25s;transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.card:hover,.cert:hover{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px)}
+.card::after,.cert::after,.stat::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(212,168,75,.2),transparent 60%)}
+.card:hover::after,.cert:hover::after,.stat:hover::after{opacity:1}
+.achv{background:var(--ink);color:#f3ecdc;text-align:center;padding:16px 0;font-weight:700;font-size:clamp(15px,2vw,18px)}.achv span{color:var(--gold2);margin-inline-end:8px}
+.tabs{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:26px}
+.tab{background:none;border:0;border-bottom:2px solid transparent;padding:4px 0;font:700 15px 'Cairo',sans-serif;color:var(--muted);cursor:pointer}.tab.on{color:var(--ink);border-color:var(--gold2)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+@media(max-width:960px){.pgrid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.pgrid{grid-template-columns:1fr}}
+.pc{display:block}
+.pcov{position:relative;aspect-ratio:16/10;border-radius:4px;overflow:hidden;background:linear-gradient(135deg,#0a1430,#1b2f6b);background-size:cover;background-position:center;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:22px}
+.pcov::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 38px,rgba(255,255,255,.06) 38px 39px)}
+.pcov.img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,20,48,.88),rgba(10,20,48,.1))}
+.pcov>*{position:relative;z-index:1}
+.pcov>.ptag,.pcov>.pmono{position:absolute;z-index:2}
+.ptag,.ptag2{background:#faf6ee;color:var(--ink);font-size:12px;font-weight:700;padding:3px 12px;border-radius:3px}
+.ptag{top:16px;inset-inline-start:16px}
+.pmono{top:16px;inset-inline-end:16px;border:1px solid var(--gold2);color:var(--gold2);font-family:'Cormorant Garamond',serif;width:46px;height:46px;display:grid;place-items:center;font-size:18px}
+.pct{font-family:'Amiri',serif;font-size:21px;line-height:1.5;border-top:1px solid var(--gold2);padding-top:12px;width:fit-content;max-width:100%}
+.pm{color:var(--muted);font-size:13px;margin:14px 0 4px}
+.pt2{font-family:'Amiri',serif;font-size:23px;line-height:1.5;transition:color .25s}.pc:hover .pt2{color:var(--gold)}
+.pe{color:var(--muted);font-size:15px}
+.pc .pcov{transition:filter .3s}.pc:hover .pcov{filter:brightness(1.12)}
+#pview{padding:56px 0 90px}.narrow{max-width:780px}
+#pbody h1{font-family:'Amiri',serif;font-size:clamp(30px,5vw,46px);line-height:1.4;margin:16px 0 6px}
+#pbody img{width:100%;border-radius:12px;margin:18px 0}
+.pbt{font-size:18px;line-height:2;white-space:pre-wrap;margin-top:18px}
+#ld{border:0;border-radius:16px;padding:26px;background:#fff;margin:auto;width:min(360px,92vw)}#ld form{display:grid;gap:12px}
+.cd,.cr{position:fixed;top:0;left:0;pointer-events:none;z-index:999;border-radius:50%;opacity:0;transition:opacity .3s}
+.cd{width:7px;height:7px;background:var(--gold2);margin:-3.5px 0 0 -3.5px}
+.cr{width:40px;height:40px;margin:-20px 0 0 -20px;border:1.5px solid #3b5bbf;transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s,opacity .3s}
+.cr.h{width:72px;height:72px;margin:-36px 0 0 -36px;background:rgba(212,168,75,.14);border-color:var(--gold2)}
+.cr.dn{width:28px;height:28px;margin:-14px 0 0 -14px}
+.hc .cd,.hc .cr{opacity:1}
+.hc,.hc a,.hc button,.hc .cert,.hc .card{cursor:none}
+@media(prefers-reduced-motion:reduce){.card,.cert,.stat,.pc{transform:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
 <a href="#top"><img src="logo.png" alt="مستند للاستشارات المهنية - Mustahad Professional Services"></a>
-<div class="links"><a href="#about">نبذة</a><a href="#services">الخدمات</a><a href="#why">مميزاتنا</a><a href="#experience">الخبرة</a><a href="#certs">الشهادات</a><a href="#comments">آراء الزوار</a><a href="#contact">تواصل</a></div>
+<div class="links"><a href="#about">نبذة</a><a href="#services">الخدمات</a><a href="#why">مميزاتنا</a><a href="#experience">الخبرة</a><a href="#certs">الشهادات</a><a href="#posts">المنشورات</a><a href="#comments">آراء الزوار</a><a href="#contact">تواصل</a></div>
 <a class="btn p" href="#contact">استشارة مجانية</a>
 </nav></div></header>
 
@@ -121,10 +159,10 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <div>
 <p class="eyebrow">الدمام · المنطقة الشرقية · المملكة العربية السعودية</p>
 <h1>محمود فايد</h1>
-<p class="role">مراجع أول وأخصائي ضريبة القيمة المضافة</p>
-<p class="lead">مراجعة مستقلة وموثوقة للقوائم المالية، وإقرارات زكوية وضريبية دقيقة، تساعد الشركات على الالتزام بالمعايير الدولية واللوائح المحلية وتعزيز الرقابة المالية.</p>
+<p class="role">مراجع حسابات أول ومستشار زكوي وضريبي</p>
+<p class="lead">متخصص في الزكاة وضريبة الدخل وضريبة القيمة المضافة، مع مراجعة مستقلة وموثوقة للقوائم المالية تساعد الشركات على الالتزام بالمعايير الدولية واللوائح المحلية.</p>
 <div class="btns"><a class="btn p" href="https://wa.me/966540966383" target="_blank" rel="noopener">راسلني على واتساب</a><a class="btn g" href="#certs">شاهد شهاداتي</a></div>
-<div class="badges"><span class="badge">DipIFR · ACCA</span><span class="badge">أخصائي ضريبة القيمة المضافة · SOCPA</span><span class="badge">مرشح للزمالة السعودية</span></div>
+<div class="badges"><span class="badge">DipIFR · ACCA</span><span class="badge">أخصائي ضريبة القيمة المضافة · SOCPA</span><span class="badge">مرشح للزمالة السعودية · SOCPA</span><span class="badge">محاسب قانوني لمشاريع البيع على الخارطة</span></div>
 </div>
 <div class="portrait"><img src="photo.jpg" alt="محمود فايد" width="400" height="400"></div>
 </div></div>
@@ -135,6 +173,8 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <div class="stat"><div class="n"><i data-count="90">0</i><i>+</i></div><p>إقرار ضريبة استقطاع</p></div>
 <div class="stat"><div class="n"><i data-count="7">0</i><i>+</i></div><p>سنوات خبرة في المراجعة</p></div>
 </div></div>
+
+<div class="achv"><div class="wrap"><span>✔</span> تم إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية</div></div>
 
 <section id="about"><div class="wrap">
 <p class="tag">نبذة عني</p><h2>الدقة والموثوقية في كل سجل مالي</h2>
@@ -166,19 +206,36 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 
 <section id="experience" class="alt"><div class="wrap">
 <p class="tag">الخبرة</p><h2>أين عملت</h2>
-<div class="job"><div class="when">4 سنوات<small>دوام كامل · الدمام</small></div><div><h3>مراجع أول</h3><p class="where">مستند للاستشارات المهنية (شركة مراجعة) · الدمام، السعودية</p><ul><li>إعداد ورفع إقرارات الزكاة وضريبة الدخل والقيمة المضافة والاستقطاع.</li><li>خبرة في ملفات المحتوى المحلي ومراجعة القوائم المالية.</li></ul></div></div>
+<div class="job"><div class="when">4 سنوات<small>دوام كامل · الدمام</small></div><div><h3>مراجع أول</h3><p class="where">مستند للاستشارات المهنية (شركة مراجعة) · الدمام، السعودية</p><ul><li>إعداد ورفع إقرارات الزكاة وضريبة الدخل والقيمة المضافة والاستقطاع.</li><li>خبرة في ملفات المحتوى المحلي ومراجعة القوائم المالية.</li><li>تم إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية.</li></ul></div></div>
 <div class="job"><div class="when">أكتوبر 2019 – ديسمبر 2022<small>3 سنوات و3 أشهر · الجيزة</small></div><div><h3>مراجع أول</h3><p class="where">مؤسسة أبو السعود · الجيزة، مصر</p><ul><li>مراجعة حسابات شركات عالمية مدرجة في البورصة المصرية.</li></ul></div></div>
 <div class="job"><div class="when">2018<small>جامعة الزقازيق</small></div><div><h3>بكالوريوس المحاسبة</h3><p class="where">التقدير العام: جيد</p></div></div>
 </div></section>
 
 <section id="certs"><div class="wrap">
 <p class="tag">الشهادات المهنية</p><h2>مؤهلات معتمدة يمكنك الاطلاع عليها</h2>
-<p class="sub">اضغط على أي شهادة لعرضها بالحجم الكامل. يمكن التحقق من شهادة SOCPA عبر الرابط الرسمي المدون عليها.</p>
+<p class="sub">اضغط على أي شهادة لعرضها بالحجم الكامل. تم إخفاء الدرجات وبيانات الهوية حفاظًا على الخصوصية.</p>
 <div class="certs">
 <div class="cert" data-img="socpa-vat.jpg"><img src="socpa-vat.jpg" alt="شهادة أخصائي ضريبة القيمة المضافة من SOCPA"><h3>أخصائي ضريبة القيمة المضافة</h3><p>الهيئة السعودية للمراجعين والمحاسبين (SOCPA) · 2024</p></div>
 <div class="cert" data-img="acca-dipifr.jpg"><img src="acca-dipifr.jpg" alt="دبلوم ACCA في التقارير المالية الدولية"><h3>Diploma in International Financial Reporting</h3><p>ACCA · يناير 2024</p></div>
+<div class="cert" data-img="fellowship-zakat.jpg"><img src="fellowship-zakat.jpg" alt="اختبار الزمالة: الزكاة والضريبة"><h3>اختبار الزمالة: الزكاة والضريبة</h3><p>SOCPA · الدورة 3</p></div>
+<div class="cert" data-img="fellowship-business.jpg"><img src="fellowship-business.jpg" alt="اختبار الزمالة: بيئة الأعمال"><h3>اختبار الزمالة: بيئة الأعمال</h3><p>SOCPA · الدورة 3</p></div>
+<div class="cert" data-img="fellowship-law.jpg"><img src="fellowship-law.jpg" alt="اختبار الزمالة: الأنظمة"><h3>اختبار الزمالة: الأنظمة</h3><p>SOCPA · الدورة 4</p></div>
+<div class="cert" data-img="offplan-cert.jpg"><img src="offplan-cert.jpg" alt="المحاسب القانوني لمشاريع البيع على الخارطة"><h3>المحاسب القانوني لمشاريع البيع على الخارطة</h3><p>المعهد العقاري السعودي · أبريل 2026</p></div>
 </div>
 <p class="note">ستُضاف بقية الشهادات هنا قريبًا.</p>
+</div></section>
+
+<section id="posts" class="alt"><div class="wrap">
+<p class="tag">المدونة</p><h2>أحدث المنشورات</h2>
+<form id="pform" hidden>
+<input name="title" placeholder="عنوان المنشور" required maxlength="140">
+<select name="cat"><option>مقال</option><option>تنبيه ضريبي</option><option>تحديث نظامي</option><option>خبر</option></select>
+<textarea name="text" placeholder="نص المنشور (اترك سطرًا فارغًا بين الفقرات)" required maxlength="4000" style="min-height:160px"></textarea>
+<input name="img" type="file" accept="image/*">
+<button class="btn p" type="submit">رفع ونشر الآن</button><p class="note" id="pnote"></p>
+</form>
+<div class="tabs" id="ptabs"></div>
+<div class="pgrid" id="plist"><p class="note">جاري التحميل…</p></div>
 </div></section>
 
 <section class="cta"><div class="wrap">
@@ -203,14 +260,14 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <div class="cols">
 <form id="ct">
 <div class="row2"><input name="name" placeholder="اسمك" required><input name="phone" placeholder="رقم الهاتف" inputmode="tel"></div>
-<div class="row2"><input name="email" type="email" placeholder="البريد الإلكتروني" required><select name="dept"><option>القسم</option><option>الزكاة وضريبة الدخل</option><option>ضريبة القيمة المضافة</option><option>ضريبة الاستقطاع</option><option>مراجعة القوائم المالية</option><option>أخرى</option></select></div>
+<input name="email" type="email" placeholder="البريد الإلكتروني" required>
 <input name="subject" placeholder="الموضوع" required>
 <textarea name="message" placeholder="نص الرسالة" required></textarea>
 <input class="hp" name="website" tabindex="-1" autocomplete="off">
 <button class="btn p" type="submit">إرسال</button><p class="note" id="tnote"></p>
 </form>
 <div class="info">
-<p><b>مكتب مستند للاستشارات المهنية</b></p>
+<p><b>محمود فايد</b> · مراجع حسابات ومستشار زكوي وضريبي</p>
 <p><b>العنوان:</b> طريق الملك فيصل، حي الطبيشي، الدمام</p>
 <p><b>البريد:</b> <a href="mailto:Mahmoud@bca.sa">Mahmoud@bca.sa</a></p>
 <p><b>واتساب:</b> <a href="https://wa.me/966540966383" dir="ltr">+966 540 966 383</a></p>
@@ -219,14 +276,17 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 </div>
 </div></section>
 </main>
+<section id="pview" hidden><div class="wrap narrow"><a class="lnk" href="#posts">← كل المنشورات</a><article id="pbody"></article></div></section>
 
-<footer><div class="wrap">© <span id="yr">2026</span> محمود فايد · مستند للاستشارات المهنية. جميع الحقوق محفوظة.</div></footer>
+<footer><div class="wrap"><div class="vis"><span>متصفحون الآن: <b id="von">—</b></span><span>إجمالي الزوار: <b id="vtot">—</b></span></div>© <span id="yr">2026</span> محمود فايد · مستند للاستشارات المهنية. جميع الحقوق محفوظة. · <a href="#" id="lbtn" class="lnk">دخول المالك</a></div></footer>
 <a class="wa" href="https://wa.me/966540966383" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 .9-2.300c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.1.5.1.6-.1l.9-1.100c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg></a>
+<dialog id="ld"><form id="lform"><h3>دخول المالك</h3><input type="password" name="pw" placeholder="كلمة المرور" required autocomplete="current-password"><button class="btn p" type="submit">دخول</button><button class="lnk" type="button" onclick="this.closest('dialog').close()">إلغاء</button><p class="note" id="lnote"></p></form></dialog>
+<div class="cd"></div><div class="cr"></div>
 <dialog id="lb"><img alt=""></dialog>
 
 <script>
 /* ===== الإعداد: ضع رابط Google Apps Script هنا (راجع الشرح) ===== */
-var API="https://script.google.com/macros/s/AKfycbwuls9DPFVaRhb_Zb1D4EiU2GdaI6c_d8Q_l51_x1XYEQ4DClcidRZGho1P-NQvW4t2/exec";
+var API="";
 var OWNER_EMAIL="Mahmoud@bca.sa";
 (function(){
 var $=function(s,c){return(c||document).querySelector(s)};
@@ -239,12 +299,11 @@ document.querySelectorAll('[data-count]').forEach(function(el){io.observe(el)});
 var lb=$('#lb');document.querySelectorAll('.cert').forEach(function(c){c.onclick=function(){$('img',lb).src=c.dataset.img;lb.showModal()}});
 lb.onclick=function(){lb.close()};
 /* owner mode: افتح الموقع مرة واحدة بالرابط ?admin=كلمتك */
-var q=new URLSearchParams(location.search).get('admin');try{if(q)localStorage.setItem('ok',q)}catch(e){}
 var OK="";try{OK=localStorage.getItem('ok')||""}catch(e){}
 /* comments */
 var list=[];
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function fmt(t){try{return new Date(t).toLocaleDateString('ar-SA',{year:'numeric',month:'short',day:'numeric'})}catch(e){return''}}
+function fmt(t,full){try{var o={year:'numeric',month:'long',day:'numeric'};if(full){o.hour='2-digit';o.minute='2-digit'}return new Date(t).toLocaleString('ar-SA-u-ca-gregory-nu-latn',o)}catch(e){return''}}
 function item(c,isReply){
  var b=el('div',isReply?'rp':'cm'),h=el('div');
  h.appendChild(el('b','',c.name));
@@ -273,11 +332,80 @@ function send(p){
  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).then(function(){setTimeout(load,800)}).catch(function(){})}
 $('#cform').onsubmit=function(e){e.preventDefault();var f=e.target;if(f.website.value)return;send({type:'comment',name:f.name.value,text:f.text.value});f.reset();$('#cnote').textContent=API?'تم استلام تعليقك، شكرًا لك.':$('#cnote').textContent};
 load();
+/* posts */
+var plist=[],cat='الكل',ploaded=false,cur='';
+function rt(t){var n=Math.max(1,Math.round(t.trim().split(/\s+/).length/180));return n===1?'دقيقة قراءة':n+' دقائق قراءة'}
+function cover(p){var c=el('div','pcov'+(p.image?' img':''));if(p.image)c.style.backgroundImage='url("'+p.image+'")';c.appendChild(el('span','ptag',p.category));c.appendChild(el('span','pmono','MF'));c.appendChild(el('div','pct',p.title));return c}
+function pdraw(){
+ var tb=$('#ptabs');tb.textContent='';var cats=['الكل'];
+ plist.forEach(function(p){if(cats.indexOf(p.category)<0)cats.push(p.category)});
+ if(cats.indexOf(cat)<0)cat='الكل';
+ cats.forEach(function(c){var t=el('button','tab'+(c===cat?' on':''),c==='الكل'?'كل المنشورات':c);t.type='button';t.onclick=function(){cat=c;pdraw()};tb.appendChild(t)});
+ var b=$('#plist');b.textContent='';
+ var arr=plist.filter(function(p){return cat==='الكل'||p.category===cat}).sort(function(x,y){return new Date(y.time)-new Date(x.time)});
+ if(!arr.length)b.appendChild(el('p','note','لا توجد منشورات بعد.'));
+ arr.forEach(function(p){var a=el('a','pc');a.href='#post-'+p.id;a.appendChild(cover(p));
+  a.appendChild(el('div','pm',fmt(p.time)+'  ·  '+rt(p.text)));a.appendChild(el('h3','pt2',p.title));
+  a.appendChild(el('p','pe',p.text.replace(/\s+/g,' ').slice(0,130)+(p.text.length>130?'…':'')));b.appendChild(a)});
+ route()}
+function route(){var h=location.hash,m=$('main'),v=$('#pview');
+ if(h.indexOf('#post-')===0){
+  var p=plist.filter(function(x){return'post-'+x.id===h.slice(1)})[0];
+  if(!p&&!ploaded)return;
+  m.hidden=true;v.hidden=false;var b=$('#pbody');b.textContent='';
+  if(!p){b.appendChild(el('p','note','المنشور غير موجود.'))}
+  else{b.appendChild(el('span','ptag2',p.category));b.appendChild(el('h1','',p.title));
+   b.appendChild(el('div','pm',fmt(p.time,1)+'  ·  '+rt(p.text)));
+   if(p.image){var i=document.createElement('img');i.src=p.image;i.alt='';b.appendChild(i)}
+   b.appendChild(el('div','pbt',p.text));
+   if(OK){var d=el('button','lnk','حذف المنشور');d.type='button';d.onclick=function(){if(confirm('حذف هذا المنشور؟')){location.hash='#posts';psend({type:'delpost',id:p.id})}};b.appendChild(d)}
+   document.title=p.title+' | محمود فايد'}
+  if(cur!==h){window.scrollTo(0,0);cur=h}
+ }else if(!v.hidden){cur='';v.hidden=true;m.hidden=false;document.title='محمود فايد | مراجع حسابات أول ومستشار زكوي وضريبي';
+  var t=h&&document.getElementById(h.slice(1));if(t)t.scrollIntoView();else window.scrollTo(0,0)}}
+window.addEventListener('hashchange',route);
+function plocal(){try{return JSON.parse(localStorage.getItem('ps')||'[]')}catch(e){return[]}}
+function pload(){if(!API){plist=plocal();ploaded=true;pdraw();return}
+ fetch(API+'?a=posts').then(function(r){return r.json()}).then(function(d){plist=d;ploaded=true;pdraw()}).catch(function(){ploaded=true;pdraw()})}
+function psend(p){p.key=OK;
+ if(!API){var a=plocal();if(p.type==='delpost')a=a.filter(function(x){return x.id!==p.id});else a.push({id:'l'+Date.now(),title:p.title,category:p.category,text:p.text,image:p.image,time:new Date().toISOString()});
+  try{localStorage.setItem('ps',JSON.stringify(a))}catch(e){}plist=a;pdraw();return}
+ return fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).then(function(){setTimeout(pload,1500)})}
+function shrink(f,cb){if(!f)return cb('');var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,1000/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*s;cv.height=im.height*s;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);cb(cv.toDataURL('image/jpeg',.75))};im.src=r.result};r.readAsDataURL(f)}
+$('#pform').onsubmit=function(e){e.preventDefault();var f=e.target,n=$('#pnote');n.textContent='جاري الرفع...';
+ shrink(f.img.files[0],function(img){Promise.resolve(psend({type:'post',title:f.title.value,category:f.cat.value,text:f.text.value,image:img})).then(function(){n.textContent='تم النشر.';f.reset()}).catch(function(){n.textContent='تعذر النشر، حاول مرة أخرى.'})})};
+/* owner login */
+var ld=$('#ld');
+function applyAuth(r){$('#pform').hidden=!OK;$('#lbtn').textContent=OK?'تسجيل خروج المالك':'دخول المالك';if(r)pdraw()}
+$('#lbtn').onclick=function(e){e.preventDefault();if(OK){OK='';try{localStorage.removeItem('ok')}catch(x){}applyAuth(1)}else{$('#lnote').textContent='';ld.showModal()}};
+$('#lform').onsubmit=function(e){e.preventDefault();var f=e.target,pw=f.pw.value;
+ function done(ok){if(ok){OK=pw;try{localStorage.setItem('ok',pw)}catch(x){}ld.close();f.reset();applyAuth(1)}else $('#lnote').textContent='كلمة المرور غير صحيحة'}
+ if(!API)return done(true);
+ fetch(API+'?a=auth&key='+encodeURIComponent(pw)).then(function(r){return r.json()}).then(function(d){done(d.ok)}).catch(function(){$('#lnote').textContent='تعذر الاتصال بالخادم'})};
+applyAuth(0);pload();
+/* cursor ring + hover motion */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ var cd=$('.cd'),cr=$('.cr'),mx=-100,my=-100,rx=-100,ry=-100,lt=null;
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches){document.body.classList.add('hc');
+  (function loop(){rx+=(mx-rx)*.16;ry+=(my-ry)*.16;cd.style.transform='translate3d('+mx+'px,'+my+'px,0)';cr.style.transform='translate3d('+rx+'px,'+ry+'px,0)';requestAnimationFrame(loop)})()}
+ document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;
+  var t=e.target.closest?e.target.closest('.card,.cert,.stat,.pc'):null;
+  if(lt&&lt!==t){lt.style.setProperty('--rx','0deg');lt.style.setProperty('--ry','0deg')}
+  if(t){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;t.style.setProperty('--mx',x*100+'%');t.style.setProperty('--my',y*100+'%');t.style.setProperty('--ry',((x-.5)*6)+'deg');t.style.setProperty('--rx',((.5-y)*6)+'deg')}
+  lt=t;cr.classList.toggle('h',!!(e.target.closest&&e.target.closest('a,button,.cert,.card,.stat,input,select,textarea,.tab')))});
+ document.addEventListener('mousedown',function(){cr.classList.add('dn')});document.addEventListener('mouseup',function(){cr.classList.remove('dn')});
+ document.documentElement.addEventListener('mouseleave',function(){cd.style.opacity=0;cr.style.opacity=0});document.documentElement.addEventListener('mouseenter',function(){cd.style.opacity='';cr.style.opacity=''})}
+/* visitors */
+var vid;try{vid=localStorage.getItem('vid');if(!vid){vid=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('vid',vid)}}catch(e){vid='x'+Math.random().toString(36).slice(2)}
+var seen=false;try{seen=!!localStorage.getItem('seen')}catch(e){}
+function ping(){if(!API)return;
+ fetch(API+'?a=hit&vid='+vid+'&new='+(seen?0:1)+(OK?'&peek=1':'')).then(function(r){return r.json()}).then(function(d){$('#von').textContent=d.online;$('#vtot').textContent=d.total;if(!seen&&!OK){seen=true;try{localStorage.setItem('seen','1')}catch(e){}}}).catch(function(){})}
+ping();setInterval(function(){if(!document.hidden)ping()},45000);
 /* contact */
 $('#ct').onsubmit=function(e){e.preventDefault();var f=e.target;if(f.website.value)return;
- var d={type:'contact'};['name','phone','email','dept','subject','message'].forEach(function(k){d[k]=f[k].value});
+ var d={type:'contact'};['name','phone','email','subject','message'].forEach(function(k){d[k]=f[k].value});
  if(API){fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});$('#tnote').textContent='تم إرسال رسالتك، سنتواصل معك قريبًا.';f.reset()}
- else{location.href='mailto:'+OWNER_EMAIL+'?subject='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+' | '+d.phone+' | '+d.email+' | '+d.dept)}};
+ else{location.href='mailto:'+OWNER_EMAIL+'?subject='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+' | '+d.phone+' | '+d.email)}};
 })();
 </script>
 </body>
