@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>محمود فايد | مراجع حسابات أول ومستشار زكوي وضريبي، السعودية</title>
-<meta name="description" content="محمود فايد، مراجع حسابات أول ومستشار زكوي وضريبي، أخصائي ضريبة قيمة مضافة معتمد من SOCPA، وخبير حسابات المشاريع العقارية على الخارطة. الدمام، السعودية.">
+<title>محمود فايد | مدير مراجعة ومستشار زكوي وضريبي، السعودية</title>
+<meta name="description" content="محمود فايد، مدير مراجعة ومستشار زكوي وضريبي، أخصائي ضريبة قيمة مضافة معتمد من SOCPA، وخبير حسابات المشاريع العقارية على الخارطة. الدمام، السعودية.">
 <meta property="og:title" content="محمود فايد | مراجع أول وأخصائي ضريبة القيمة المضافة">
 <meta property="og:image" content="photo.jpg">
 <meta name="theme-color" content="#f1ebe0">
@@ -147,8 +147,8 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 @media(prefers-reduced-motion:reduce){.card,.cert,.stat,.pc{transform:none!important}}
 .navr{display:flex;align-items:center;gap:10px}
 .lang{border:1px solid var(--gold);background:transparent;color:var(--ink);border-radius:10px;padding:8px 14px;font:700 14px 'Cairo',sans-serif;cursor:pointer;transition:.2s}.lang:hover{background:var(--gold);color:#fff}
-.in{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#0a66c2;color:#fff;font-weight:700;font-size:15px;transition:.2s}
-.in:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,102,194,.35)}.in svg{width:20px;height:20px;fill:#fff}.in span{direction:ltr}
+.in{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;border:1px solid var(--gold);background:transparent;color:var(--ink);font-weight:700;font-size:15px;transition:.2s}
+.in:hover{background:var(--gold);color:#fff}.in svg{width:20px;height:20px;fill:currentColor}.in span{direction:ltr}
 .abt p{margin-bottom:12px}
 .fl{display:grid;gap:4px;font-size:13px;color:var(--muted)}.pg{width:100%;height:8px}
 #rform,#cform2{max-width:680px;margin-bottom:26px;padding:20px;background:#fff;border:1px dashed var(--gold2);border-radius:var(--r)}#rform[hidden],#cform2[hidden]{display:none}
@@ -158,6 +158,32 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 .fc .meta{color:var(--muted);font-size:13px}.fc .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.fc .btn{padding:8px 16px;font-size:14px}
 [dir=ltr] .stat .n{text-align:left}
 .links a,.btn,.lang,.in{white-space:nowrap}.links{gap:18px;font-size:14px}nav>a:first-child{flex-shrink:0}@media(max-width:1120px){.links{display:none}}
+/* v3: navy accents + text motion */
+.stats{background:var(--ink);border-color:#1c2c5e}
+.stat{border-color:rgba(255,255,255,.12)}
+.stat .n i{color:#fff}.stat .n i:last-child{color:var(--gold2)}.stat p{color:#b9c0d6}
+@media(max-width:800px){.stat{border-bottom-color:rgba(255,255,255,.12)}}
+.achv{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));color:var(--ink)}.achv span{color:var(--ink)}
+#certs{background:linear-gradient(180deg,#0f1b3d,#18295c);color:#fff}
+#certs .sub{color:#b9c0d6}#certs .tag{color:var(--gold2)}#certs #crest{margin-top:14px}
+#cform2 .note,#cform2 .fl{color:var(--muted)}
+.hero{background:radial-gradient(800px 380px at 15% 0,rgba(212,168,75,.22),transparent 60%),radial-gradient(700px 420px at 95% 100%,rgba(15,27,61,.1),transparent 60%)}
+h1,h2{--mx:-999px;--my:-999px;background:radial-gradient(circle 150px at var(--mx) var(--my),var(--gold2) 0,var(--gold) 40%,var(--tc,var(--ink)) 78%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cta h2,#certs h2{--tc:#fff}
+.links a{position:relative}.links a::after{content:"";position:absolute;inset-inline:0;bottom:-6px;height:2px;background:var(--gold2);transform:scaleX(0);transition:transform .3s}.links a:hover::after{transform:scaleX(1)}
+.card h3,.cert h3{transition:color .25s,transform .25s}.card:hover h3,.cert:hover h3{color:var(--gold);transform:translateY(-2px)}
+.stat .n{transition:transform .3s;transform-origin:right center}[dir=ltr] .stat .n{transform-origin:left center}.stat:hover .n{transform:scale(1.07)}
+.hero .wrap>div:first-child{transform:translate(calc(var(--px,0)*-7px),calc(var(--py,0)*-5px));transition:transform .35s ease-out}
+.portrait{transform:translate(calc(var(--px,0)*12px),calc(var(--py,0)*10px));transition:transform .35s ease-out}
+.rvok .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rvok .rv.on{opacity:1;transform:none}
+.ctl{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px}.ctl .lnk{font-size:13px}
+@media(prefers-reduced-motion:reduce){.rvok .rv{opacity:1;transform:none}.portrait,.hero .wrap>div:first-child{transform:none}}
+#vd{border:0;border-radius:14px;padding:0;background:#fff;width:min(1100px,96vw);height:92vh;margin:auto;overflow:hidden}#vd[open]{display:flex;flex-direction:column}
+.vbar{display:flex;gap:10px;padding:10px 14px;background:var(--bg2);justify-content:space-between}.vbar .btn{padding:8px 18px;font-size:14px}#vf{flex:1;width:100%;border:0}
+.pdfv{width:100%;height:72vh;min-height:480px;border:1px solid var(--line);border-radius:12px;background:#fff;margin-top:12px}
+.gbox{margin-bottom:14px}.gchip{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.gchip img,.av{border-radius:50%;object-fit:cover}.gchip img{width:36px;height:36px}.av{width:26px;height:26px;vertical-align:middle;margin-inline-end:8px}
+.vb{background:#e5f2e9;color:#1b6b3a;font-size:11px;padding:1px 8px;border-radius:99px;margin-inline-start:6px;font-weight:700}
 </style>
 </head>
 <body>
@@ -172,7 +198,7 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <div>
 <p class="eyebrow">الدمام · المنطقة الشرقية · المملكة العربية السعودية</p>
 <h1>محمود فايد</h1>
-<p class="role">مراجع حسابات أول ومستشار زكوي وضريبي</p>
+<p class="role">مدير مراجعة ومستشار زكوي وضريبي</p>
 <p class="lead">متخصص في الزكاة، وضريبة الدخل، وضريبة القيمة المضافة، وحسابات المشاريع العقارية على الخارطة، مع مراجعة مستقلة وموثوقة للقوائم المالية تساعد الشركات على الالتزام بالمعايير الدولية واللوائح المحلية.</p>
 <div class="btns"><a class="btn p" href="https://wa.me/966540966383" target="_blank" rel="noopener">راسلني على واتساب</a><a class="btn g" href="#certs">شاهد شهاداتي</a><a class="in" href="https://www.linkedin.com/in/mahmoud-fayed-%F0%9F%87%AA%F0%9F%87%AC-dipifr-vat-specialist-8454381b7" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>mahmoudfayed</span></a></div>
 <div class="badges"><span class="badge">DipIFR · ACCA</span><span class="badge">أخصائي ضريبة القيمة المضافة · SOCPA</span><span class="badge">مرشح للزمالة السعودية · SOCPA</span><span class="badge">خبير حسابات المشاريع العقارية على الخارطة</span></div>
@@ -234,17 +260,8 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <section id="certs"><div class="wrap">
 <p class="tag">الشهادات المهنية</p><h2>مؤهلات معتمدة يمكنك الاطلاع عليها</h2>
 <p class="sub">اضغط على أي شهادة لعرضها بالحجم الكامل. تم إخفاء الدرجات وبيانات الهوية حفاظًا على الخصوصية.</p>
-<div class="certs">
-<div class="cert" data-img="socpa-vat.jpg"><img src="socpa-vat.jpg" alt="شهادة أخصائي ضريبة القيمة المضافة من SOCPA"><h3>أخصائي ضريبة القيمة المضافة</h3><p>الهيئة السعودية للمراجعين والمحاسبين (SOCPA) · 2024</p></div>
-<div class="cert" data-img="acca-dipifr.jpg"><img src="acca-dipifr.jpg" alt="دبلوم ACCA في التقارير المالية الدولية"><h3>Diploma in International Financial Reporting</h3><p>ACCA · يناير 2024</p></div>
-<div class="cert" data-img="fellowship-zakat.jpg"><img src="fellowship-zakat.jpg" alt="اختبار الزمالة: الزكاة والضريبة"><h3>اختبار الزمالة: الزكاة والضريبة</h3><p>SOCPA · الدورة 3</p></div>
-<div class="cert" data-img="fellowship-business.jpg"><img src="fellowship-business.jpg" alt="اختبار الزمالة: بيئة الأعمال"><h3>اختبار الزمالة: بيئة الأعمال</h3><p>SOCPA · الدورة 3</p></div>
-<div class="cert" data-img="fellowship-law.jpg"><img src="fellowship-law.jpg" alt="اختبار الزمالة: الأنظمة"><h3>اختبار الزمالة: الأنظمة</h3><p>SOCPA · الدورة 4</p></div>
-<div class="cert" data-img="offplan-cert.jpg"><img src="offplan-cert.jpg" alt="خبير حسابات المشاريع العقارية على الخارطة"><h3>خبير حسابات المشاريع العقارية على الخارطة</h3><p>المعهد العقاري السعودي · أبريل 2026</p></div>
-<div class="cert" data-img="employee-award.jpg"><img src="employee-award.jpg" alt="شهادة الموظف المثالي"><h3>شهادة الموظف المثالي</h3><p>مؤسسة أبو السعود · أغسطس 2022</p></div>
-<div class="cert" data-img="experience-letter.jpg"><img src="experience-letter.jpg" alt="شهادة خبرة"><h3>شهادة خبرة</h3><p>مؤسسة أبو السعود · 2021</p></div>
-</div>
-<div class="certs dyn" id="dcerts"></div>
+<div class="certs" id="dcerts"></div>
+<button class="lnk" id="crest" type="button" hidden>استعادة الشهادات المخفية</button>
 <form id="cform2" hidden>
 <input name="title" placeholder="اسم الشهادة" required maxlength="140">
 <input name="desc" placeholder="الجهة المانحة والتاريخ (اختياري)" maxlength="200">
@@ -294,6 +311,7 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <p class="tag">آراء الزوار</p><h2>اترك تعليقك</h2>
 <div class="cols">
 <div>
+<div id="gbox" class="gbox" hidden></div>
 <form id="cform"><input name="name" placeholder="اسمك" required maxlength="60"><textarea name="text" placeholder="اكتب تعليقك" required maxlength="800"></textarea><input class="hp" name="website" tabindex="-1" autocomplete="off"><button class="btn p" type="submit">نشر التعليق</button></form>
 <p class="note" id="cnote"></p>
 </div>
@@ -313,7 +331,7 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 <button class="btn p" type="submit">إرسال</button><p class="note" id="tnote"></p>
 </form>
 <div class="info">
-<p><b>محمود فايد</b> · مراجع حسابات ومستشار زكوي وضريبي</p>
+<p><b>محمود فايد</b> · مدير مراجعة ومستشار زكوي وضريبي</p>
 <p><b>العنوان:</b> طريق الملك فيصل، حي الطبيشي، الدمام</p>
 <p><b>البريد:</b> <a href="mailto:Mahmoud@bca.sa">Mahmoud@bca.sa</a></p>
 <p><b>بريد إضافي:</b> <a href="mailto:mahmoudfayed29@gmail.com">mahmoudfayed29@gmail.com</a></p>
@@ -324,17 +342,19 @@ footer{background:var(--ink);color:#d9d3c3;text-align:center;padding:26px 0;font
 </div>
 </div></section>
 </main>
-<section id="pview" hidden><div class="wrap narrow"><a class="lnk" href="#posts">← كل المنشورات</a><article id="pbody"></article></div></section>
+<section id="pview" hidden><div class="wrap narrow"><a class="lnk" id="pback" href="#posts">← كل المنشورات</a><article id="pbody"></article></div></section>
 
 <footer><div class="wrap"><div class="vis"><span>متصفحون الآن: <b id="von">—</b></span><span>إجمالي الزوار: <b id="vtot">—</b></span></div>© <span id="yr">2026</span> محمود فايد · مستند للاستشارات المهنية. جميع الحقوق محفوظة. · <a href="#" id="lbtn" class="lnk">دخول المالك</a></div></footer>
 <a class="wa" href="https://wa.me/966540966383" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 .9-2.300c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.1.5.1.6-.1l.9-1.100c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg></a>
 <dialog id="ld"><form id="lform"><h3>دخول المالك</h3><input type="password" name="pw" placeholder="كلمة المرور" required autocomplete="current-password"><button class="btn p" type="submit">دخول</button><button class="lnk" type="button" onclick="this.closest('dialog').close()">إلغاء</button><p class="note" id="lnote"></p></form></dialog>
 <div class="cd"></div><div class="cr"></div>
+<dialog id="vd"><div class="vbar"><a class="btn p" id="vdl" target="_blank" rel="noopener">تحميل</a><button class="btn g" id="vcl" type="button">إغلاق</button></div><iframe id="vf" title="preview" allowfullscreen></iframe></dialog>
 <dialog id="lb"><img alt=""></dialog>
 
 <script>
 /* ===== الإعداد: ضع رابط Google Apps Script هنا (راجع الشرح) ===== */
-var API="https://script.google.com/macros/s/AKfycbyNXxodAPr91CRsasxwIIr5X5Qs3OpngEhn9d35RguB3v2q17ySnID8PqTTntO7h-Ez/exec";
+var API="";
+var GCLIENT="";   // Google OAuth Client ID لتسجيل دخول الزوار بحساب Gmail (راجع الشرح)
 var OWNER_EMAIL="Mahmoud@bca.sa";
 (function(){
 var $=function(s,c){return(c||document).querySelector(s)};
@@ -354,32 +374,54 @@ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null
 function fmt(t,full){try{var o={year:'numeric',month:'long',day:'numeric'};if(full){o.hour='2-digit';o.minute='2-digit'}return new Date(t).toLocaleString(lang==='en'?'en-GB':'ar-SA-u-ca-gregory-nu-latn',o)}catch(e){return''}}
 function item(c,isReply){
  var b=el('div',isReply?'rp':'cm'),h=el('div');
+ if(c.picture){var av=document.createElement('img');av.src=c.picture;av.alt='';av.className='av';av.referrerPolicy='no-referrer';h.appendChild(av)}
  h.appendChild(el('b','',c.name));
+ if(c.verified)h.appendChild(el('span','vb','موثّق ✓'));
  if(c.owner)h.appendChild(el('span','own','صاحب الموقع'));
  h.appendChild(el('time','',fmt(c.time)));b.appendChild(h);b.appendChild(el('p','',c.text));
  if(!isReply){
   list.filter(function(r){return r.parent===c.id}).forEach(function(r){b.appendChild(item(r,true))});
   var btn=el('button','lnk','رد');btn.type='button';
-  btn.onclick=function(){if(b.querySelector('form'))return;var f=document.createElement('form');
+  btn.onclick=function(){if(GCLIENT&&!guser&&!OK){alert(L('سجّل الدخول بحساب Google أولًا للرد.','Please sign in with Google first to reply.'));location.hash='#comments';return}if(b.querySelector('form'))return;var f=document.createElement('form');
    f.innerHTML='<input name="name" placeholder="اسمك" required maxlength="60"><textarea name="text" placeholder="اكتب ردك" required maxlength="800"></textarea><button class="btn p" type="submit">إرسال الرد</button>';
-   if(OK)f.name.value='محمود فايد';
+   if(OK)f.name.value='محمود فايد';else if(guser){f.name.value=guser.name;f.name.hidden=true}
    f.onsubmit=function(e){e.preventDefault();send({type:'comment',parent:c.id,name:f.name.value,text:f.text.value});f.remove()};b.appendChild(f)};
   b.appendChild(btn)}
  return b}
-function draw(){var box=$('#clist');box.textContent='';
+function draw(){var all=location.hash==='#all-comments',box=all?$('#pbody'):$('#clist');box.textContent='';
  var top=list.filter(function(c){return!c.parent}).sort(function(a,b){return new Date(b.time)-new Date(a.time)});
+ if(all)box.appendChild(el('h1','','كل التعليقات'));
  if(!top.length)box.appendChild(el('p','note','كن أول من يعلّق.'));
- top.forEach(function(c){box.appendChild(item(c,false))});tl()}
+ (all?top:top.slice(0,4)).forEach(function(c){box.appendChild(item(c,false))});
+ if(!all&&top.length>4){var m=el('a','btn g');m.href='#all-comments';m.style.marginTop='14px';m.appendChild(el('span','','عرض كل التعليقات'));m.appendChild(document.createTextNode(' ('+top.length+')'));box.appendChild(m)}
+ tl()}
 function local(){try{return JSON.parse(localStorage.getItem('cm')||'[]')}catch(e){return[]}}
 function load(){
  if(!API){list=local();draw();$('#cnote').textContent=L('وضع تجريبي: التعليقات تُحفظ في متصفحك فقط حتى تضبط رابط API.','Demo mode: comments are saved in your browser only until the API link is set.');return}
  fetch(API).then(function(r){return r.json()}).then(function(d){list=d;draw()}).catch(function(){draw()})}
 function send(p){
- p.key=OK;
- if(!API){var o={id:'l'+Date.now(),parent:p.parent||'',name:p.name,text:p.text,time:new Date().toISOString(),owner:!!OK};var a=local();a.push(o);try{localStorage.setItem('cm',JSON.stringify(a))}catch(e){}list=a;draw();return}
+ p.key=OK;p.cred=gcred;
+ if(GCLIENT&&!OK){if(!guser||guser.exp*1000<Date.now()+20000){gout();alert(L('انتهت جلسة الدخول، سجّل الدخول من جديد.','Your session expired. Please sign in again.'));return}}
+ if(!API){var o={id:'l'+Date.now(),parent:p.parent||'',name:(guser&&!OK)?guser.name:p.name,text:p.text,time:new Date().toISOString(),owner:!!OK,picture:(guser&&!OK)?guser.picture:'',verified:!!(guser&&!OK)};var a=local();a.push(o);try{localStorage.setItem('cm',JSON.stringify(a))}catch(e){}list=a;draw();return}
  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).then(function(){setTimeout(load,800)}).catch(function(){})}
-$('#cform').onsubmit=function(e){e.preventDefault();var f=e.target;if(f.website.value)return;send({type:'comment',name:f.name.value,text:f.text.value});f.reset();$('#cnote').textContent=API?L('تم استلام تعليقك، شكرًا لك.','Your comment was received. Thank you.'):$('#cnote').textContent};
+$('#cform').onsubmit=function(e){e.preventDefault();var f=e.target;if(f.website.value)return;send({type:'comment',name:f.name.value,text:f.text.value});f.reset();gui();$('#cnote').textContent=API?L('تم استلام تعليقك، شكرًا لك.','Your comment was received. Thank you.'):$('#cnote').textContent};
 load();
+/* Google sign-in (verified commenters) */
+var guser=null,gcred='';
+function jwt(t){try{var p=t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(decodeURIComponent(escape(atob(p))))}catch(e){return null}}
+function gset(c){var j=jwt(c);if(!j||j.exp*1000<Date.now()){gout();return}gcred=c;guser=j;try{localStorage.setItem('gc',c)}catch(e){}gui()}
+function gout(){gcred='';guser=null;try{localStorage.removeItem('gc')}catch(e){}if(window.google&&google.accounts&&google.accounts.id)google.accounts.id.disableAutoSelect();gui()}
+function gui(){var box=$('#gbox'),f=$('#cform');if(!GCLIENT){box.hidden=true;return}
+ box.hidden=false;box.textContent='';
+ if(guser){var c=el('div','gchip');if(guser.picture){var i=document.createElement('img');i.src=guser.picture;i.alt='';i.referrerPolicy='no-referrer';c.appendChild(i)}
+  c.appendChild(el('b','',guser.name));var o=el('button','lnk','تسجيل الخروج');o.type='button';o.onclick=gout;c.appendChild(o);box.appendChild(c);
+  box.appendChild(el('p','note','سيظهر تعليقك باسمك وصورتك من Google مع علامة التوثيق.'));
+  f.hidden=false;f.name.value=guser.name;f.name.hidden=true;f.name.required=false}
+ else{box.appendChild(el('p','note','سجّل الدخول بحساب Google لإضافة تعليق موثّق.'));var d=el('div');d.id='gbtn';box.appendChild(d);f.hidden=true;
+  if(window.google&&google.accounts&&google.accounts.id){google.accounts.id.initialize({client_id:GCLIENT,callback:function(r){gset(r.credential)}});google.accounts.id.renderButton(d,{theme:'outline',size:'large',shape:'pill',locale:lang==='en'?'en':'ar'})}}
+ tl()}
+if(GCLIENT){try{var sc=localStorage.getItem('gc');if(sc)gset(sc)}catch(e){}
+ var gs=document.createElement('script');gs.src='https://accounts.google.com/gsi/client';gs.async=true;gs.onload=gui;document.head.appendChild(gs);gui()}
 /* helpers */
 function L(a,e){return lang==='en'?e:a}
 function post(p){p.key=OK;return fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)})}
@@ -387,6 +429,8 @@ function ext(n){var m=/\.([A-Za-z0-9]+)$/.exec(n||'');return m?m[1].toUpperCase(
 function fsz(n){n=+n||0;return n>=1073741824?(n/1073741824).toFixed(1)+' GB':n>=1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round(n/1024))+' KB'}
 function dl(id){return 'https://drive.google.com/uc?export=download&id='+id}
 function vw(id){return 'https://drive.google.com/file/d/'+id+'/view'}
+var vd=$('#vd');function openView(id){$('#vf').src='https://drive.google.com/file/d/'+id+'/preview';$('#vdl').href=dl(id);vd.showModal()}
+$('#vcl').onclick=function(){vd.close()};vd.addEventListener('close',function(){$('#vf').src='about:blank'});
 function th(id,w){return 'https://drive.google.com/thumbnail?id='+id+'&sz=w'+(w||800)}
 /* resumable upload straight to Google Drive (any size, any type) */
 function upFile(file,prog){return new Promise(function(res,rej){
@@ -419,7 +463,9 @@ function pdraw(){
   a.appendChild(el('div','pm',fmt(p.time)+'  ·  '+rt(p.text)));a.appendChild(el('h3','pt2',p.title));
   a.appendChild(el('p','pe',p.text.replace(/\s+/g,' ').slice(0,130)+(p.text.length>130?'…':'')));b.appendChild(a)});
  tl();route()}
-function route(){var h=location.hash,m=$('main'),v=$('#pview');
+function route(){var h=location.hash,m=$('main'),v=$('#pview'),pb=$('#pback');
+ if(h==='#all-comments'){m.hidden=true;v.hidden=false;pb.href='#comments';pb.textContent='← رجوع';draw();document.title=L('كل التعليقات','All comments')+' | '+L('محمود فايد','Mahmoud Fayed');if(cur!==h){window.scrollTo(0,0);cur=h}return}
+ pb.href='#posts';pb.textContent='← كل المنشورات';
  if(h.indexOf('#post-')===0){
   var p=plist.filter(function(x){return'post-'+x.id===h.slice(1)})[0];
   if(!p&&!ploaded)return;
@@ -429,11 +475,16 @@ function route(){var h=location.hash,m=$('main'),v=$('#pview');
    b.appendChild(el('div','pm',fmt(p.time,1)+'  ·  '+rt(p.text)));
    if(p.image){var i=document.createElement('img');i.src=p.image;i.alt='';b.appendChild(i)}
    b.appendChild(el('div','pbt',p.text));
-   if(p.attach){var a=el('a','btn p');a.href=dl(p.attach.id);a.target='_blank';a.rel='noopener';a.appendChild(el('span','','تحميل المرفق'));a.appendChild(document.createTextNode(' · '+p.attach.name+' ('+fsz(p.attach.size)+')'));b.appendChild(a)}
+   if(p.attach){b.appendChild(el('h3','','معاينة المرفق'));
+    var fr=document.createElement('iframe');fr.className='pdfv';fr.src='https://drive.google.com/file/d/'+p.attach.id+'/preview';fr.setAttribute('allowfullscreen','');fr.loading='lazy';b.appendChild(fr);
+    var row=el('div','');row.style.cssText='display:flex;gap:10px;flex-wrap:wrap;margin-top:12px';
+    var fs=el('button','btn g','ملء الشاشة');fs.type='button';fs.onclick=function(){openView(p.attach.id)};
+    var a=el('a','btn p');a.href=dl(p.attach.id);a.target='_blank';a.rel='noopener';a.appendChild(el('span','','تحميل المرفق'));a.appendChild(document.createTextNode(' · '+p.attach.name+' ('+fsz(p.attach.size)+')'));
+    row.appendChild(fs);row.appendChild(a);b.appendChild(row)}
    if(OK){var d=el('button','lnk','حذف المنشور');d.type='button';d.onclick=function(){if(confirm(L('حذف هذا المنشور؟','Delete this post?'))){location.hash='#posts';psend({type:'delpost',id:p.id})}};b.appendChild(d)}
    document.title=p.title+' | '+L('محمود فايد','Mahmoud Fayed')}
   tl();if(cur!==h){window.scrollTo(0,0);cur=h}
- }else if(!v.hidden){cur='';v.hidden=true;m.hidden=false;document.title=TITLE[lang];
+ }else if(!v.hidden){cur='';v.hidden=true;m.hidden=false;document.title=TITLE[lang];draw();
   var t=h&&document.getElementById(h.slice(1));if(t)t.scrollIntoView();else window.scrollTo(0,0)}}
 window.addEventListener('hashchange',route);
 function plocal(){try{return JSON.parse(localStorage.getItem('ps')||'[]')}catch(e){return[]}}
@@ -452,14 +503,36 @@ $('#pform').onsubmit=function(e){e.preventDefault();var f=e.target,n=$('#pnote')
 /* certificates + library */
 var files=[],lcat='الكل';
 function fdel(f){if(!confirm(L('حذف هذا الملف؟','Delete this file?')))return;post({type:'delfile',id:f.id}).then(function(){setTimeout(fload,1200)})}
+var lay={order:[],hidden:[],edits:{}};
+var STATIC=[
+ {id:'socpa-vat',img:'socpa-vat.jpg',title:'أخصائي ضريبة القيمة المضافة',desc:'الهيئة السعودية للمراجعين والمحاسبين (SOCPA) · 2024'},
+ {id:'acca',img:'acca-dipifr.jpg',title:'Diploma in International Financial Reporting',desc:'ACCA · يناير 2024'},
+ {id:'fz',img:'fellowship-zakat.jpg',title:'اختبار الزمالة: الزكاة والضريبة',desc:'SOCPA · الدورة 3'},
+ {id:'fb',img:'fellowship-business.jpg',title:'اختبار الزمالة: بيئة الأعمال',desc:'SOCPA · الدورة 3'},
+ {id:'fl',img:'fellowship-law.jpg',title:'اختبار الزمالة: الأنظمة',desc:'SOCPA · الدورة 4'},
+ {id:'offplan',img:'offplan-cert.jpg',title:'خبير حسابات المشاريع العقارية على الخارطة',desc:'المعهد العقاري السعودي · أبريل 2026'},
+ {id:'award',img:'employee-award.jpg',title:'شهادة الموظف المثالي',desc:'مؤسسة أبو السعود · أغسطس 2022'},
+ {id:'exp',img:'experience-letter.jpg',title:'شهادة خبرة',desc:'مؤسسة أبو السعود · 2021'}];
+function certItems(){
+ var all=STATIC.map(function(c){return{id:c.id,img:c.img,title:c.title,desc:c.desc}}).concat(files.filter(function(f){return f.kind==='cert'}).map(function(f){return{id:'f'+f.id,file:f,title:f.title,desc:f.desc}}));
+ all=all.filter(function(c){return lay.hidden.indexOf(c.id)<0});
+ all.forEach(function(c){var e=lay.edits[c.id];if(e){if(e.t!=null)c.title=e.t;if(e.d!=null)c.desc=e.d}});
+ var pos=function(id){var i=lay.order.indexOf(id);return i<0?1e6:i};
+ return all.map(function(c,i){return{c:c,i:i}}).sort(function(a,b){return pos(a.c.id)-pos(b.c.id)||a.i-b.i}).map(function(x){return x.c})}
+function lsave(){if(!API){try{localStorage.setItem('lay',JSON.stringify(lay))}catch(e){}return}return post({type:'savelayout',layout:JSON.stringify(lay)})}
+function cmove(id,d){var ids=certItems().map(function(c){return c.id}),i=ids.indexOf(id),j=i+d;if(j<0||j>=ids.length)return;ids.splice(j,0,ids.splice(i,1)[0]);lay.order=ids;lsave();fdraw()}
+function cedit(c){var t=prompt(L('اسم الشهادة','Certificate name'),c.title);if(t===null)return;var d=prompt(L('الوصف (الجهة والتاريخ)','Description (issuer and date)'),c.desc);if(d===null)return;lay.edits[c.id]={t:t,d:d};lsave();fdraw()}
+function cdel(c){if(c.file)return fdel(c.file);if(!confirm(L('إخفاء هذه الشهادة من الموقع؟ يمكنك استعادتها لاحقًا.','Hide this certificate from the site? You can restore it later.')))return;lay.hidden.push(c.id);lsave();fdraw()}
+$('#crest').onclick=function(){lay.hidden=[];lsave();fdraw()};
 function fdraw(){
  var dc=$('#dcerts');dc.textContent='';
- files.filter(function(f){return f.kind==='cert'}).forEach(function(f){
-  var c=el('div','cert');var i=document.createElement('img');i.src=th(f.fileId,700);i.alt=f.title;c.appendChild(i);
-  c.appendChild(el('h3','',f.title));c.appendChild(el('p','',f.desc));
-  c.onclick=function(){if(/^image\//.test(f.mime)){$('img',lb).src=th(f.fileId,2000);lb.showModal()}else window.open(vw(f.fileId),'_blank')};
-  if(OK){var d=el('button','lnk','حذف');d.type='button';d.onclick=function(e){e.stopPropagation();fdel(f)};c.appendChild(d)}
-  dc.appendChild(c)});
+ certItems().forEach(function(c){
+  var d=el('div','cert'),im=document.createElement('img');im.src=c.img||th(c.file.fileId,700);im.alt=c.title;d.appendChild(im);
+  d.appendChild(el('h3','',c.title));d.appendChild(el('p','',c.desc));
+  d.onclick=function(){if(c.img){$('img',lb).src=c.img;lb.showModal()}else if(/^image\//.test(c.file.mime)){$('img',lb).src=th(c.file.fileId,2000);lb.showModal()}else openView(c.file.fileId)};
+  if(OK){var k=el('div','ctl');[['تقديم',function(){cmove(c.id,-1)}],['تأخير',function(){cmove(c.id,1)}],['تعديل',function(){cedit(c)}],['حذف',function(){cdel(c)}]].forEach(function(x){var b=el('button','lnk',x[0]);b.type='button';b.onclick=function(e){e.stopPropagation();x[1]()};k.appendChild(b)});d.appendChild(k)}
+  dc.appendChild(d)});
+ $('#crest').hidden=!(OK&&lay.hidden.length);
  var res=files.filter(function(f){return f.kind==='res'}),cats=['الكل'];
  res.forEach(function(f){if(cats.indexOf(f.category)<0)cats.push(f.category)});
  if(cats.indexOf(lcat)<0)lcat='الكل';
@@ -472,12 +545,13 @@ function fdraw(){
  arr.forEach(function(f){var c=el('div','card fc');c.appendChild(el('div','ext',ext(f.name)));c.appendChild(el('h3','',f.title));
   if(f.desc)c.appendChild(el('p','',f.desc));
   c.appendChild(el('div','meta',f.category+'  ·  '+fsz(f.size)+'  ·  '+fmt(f.time)));
-  var ac=el('div','acts'),a1=el('a','btn p','تحميل'),a2=el('a','btn g','معاينة');a1.href=dl(f.fileId);a1.target='_blank';a1.rel='noopener';a2.href=vw(f.fileId);a2.target='_blank';a2.rel='noopener';ac.appendChild(a1);ac.appendChild(a2);
+  var ac=el('div','acts'),a1=el('a','btn p','تحميل'),a2=el('a','btn g','معاينة');a1.href=dl(f.fileId);a1.target='_blank';a1.rel='noopener';a2.href=vw(f.fileId);a2.target='_blank';a2.rel='noopener';a2.onclick=function(e){e.preventDefault();openView(f.fileId)};ac.appendChild(a1);ac.appendChild(a2);
   if(OK){var d=el('button','lnk','حذف');d.type='button';d.onclick=function(){fdel(f)};ac.appendChild(d)}
   c.appendChild(ac);box.appendChild(c)});
  tl()}
-function fload(){if(!API){files=[];fdraw();return}
- fetch(API+'?a=files').then(function(r){return r.json()}).then(function(d){files=d;fdraw()}).catch(fdraw)}
+function fload(){var def={order:[],hidden:[],edits:{}};
+ if(!API){try{lay=Object.assign(def,JSON.parse(localStorage.getItem('lay')||'{}'))}catch(e){}files=[];fdraw();return}
+ Promise.all([fetch(API+'?a=files').then(function(r){return r.json()}),fetch(API+'?a=layout').then(function(r){return r.json()})]).then(function(r){files=r[0];lay=Object.assign(def,r[1]);fdraw()}).catch(fdraw)}
 function bindUp(sel,kind){var f=$(sel);f.onsubmit=function(e){e.preventDefault();var n=$('.note',f),pg=$('.pg',f),file=f.file.files[0];
  if(!API){n.textContent=L('اربط رابط API أولًا لرفع الملفات.','Connect the API link first to upload files.');return}
  pg.hidden=false;pg.value=0;n.textContent=L('جاري الرفع... لا تغلق الصفحة','Uploading... keep this page open');
@@ -494,20 +568,33 @@ $('#lform').onsubmit=function(e){e.preventDefault();var f=e.target,pw=f.pw.value
 applyAuth(0);pload();fload();
 /* cursor ring + hover motion */
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
- var cd=$('.cd'),cr=$('.cr'),mx=-100,my=-100,rx=-100,ry=-100,lt=null;
+ var cd=$('.cd'),cr=$('.cr'),mx=-100,my=-100,rx=-100,ry=-100,lt=null,mg=null,hl=null,hero=$('.hero');
+ var fx=function(e){
+  var h=e.target.closest?e.target.closest('h1,h2'):null;
+  if(hl&&hl!==h){hl.style.setProperty('--mx','-999px');hl.style.setProperty('--my','-999px')}
+  if(h){var r=h.getBoundingClientRect();h.style.setProperty('--mx',(e.clientX-r.left)+'px');h.style.setProperty('--my',(e.clientY-r.top)+'px')}
+  hl=h;
+  var b=e.target.closest?e.target.closest('.btn,.in,.lang'):null;
+  if(mg&&mg!==b)mg.style.transform='';
+  if(b){var q=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-q.left-q.width/2)*.18).toFixed(1)+'px,'+((e.clientY-q.top-q.height/2)*.28-2).toFixed(1)+'px)'}
+  mg=b;
+  var hr=hero.getBoundingClientRect();if(hr.bottom>0&&hr.top<innerHeight){hero.style.setProperty('--px',(e.clientX/innerWidth-.5).toFixed(3));hero.style.setProperty('--py',(e.clientY/innerHeight-.5).toFixed(3))}};
+ document.documentElement.classList.add('rvok');
+ var rio=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');rio.unobserve(x.target)}})},{threshold:.12});
+ document.querySelectorAll('.tag,main h2,.sub,.job,.proof,.tabs,.hero .btns').forEach(function(x){x.classList.add('rv');rio.observe(x)});
  if(matchMedia('(hover:hover) and (pointer:fine)').matches){document.body.classList.add('hc');
   (function loop(){rx+=(mx-rx)*.16;ry+=(my-ry)*.16;cd.style.transform='translate3d('+mx+'px,'+my+'px,0)';cr.style.transform='translate3d('+rx+'px,'+ry+'px,0)';requestAnimationFrame(loop)})()}
  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;
   var t=e.target.closest?e.target.closest('.card,.cert,.stat,.pc'):null;
   if(lt&&lt!==t){lt.style.setProperty('--rx','0deg');lt.style.setProperty('--ry','0deg')}
   if(t){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;t.style.setProperty('--mx',x*100+'%');t.style.setProperty('--my',y*100+'%');t.style.setProperty('--ry',((x-.5)*6)+'deg');t.style.setProperty('--rx',((.5-y)*6)+'deg')}
-  lt=t;cr.classList.toggle('h',!!(e.target.closest&&e.target.closest('a,button,.cert,.card,.stat,input,select,textarea,.tab')))});
+  lt=t;fx(e);cr.classList.toggle('h',!!(e.target.closest&&e.target.closest('a,button,.cert,.card,.stat,input,select,textarea,.tab')))});
  document.addEventListener('mousedown',function(){cr.classList.add('dn')});document.addEventListener('mouseup',function(){cr.classList.remove('dn')});
  document.documentElement.addEventListener('mouseleave',function(){cd.style.opacity=0;cr.style.opacity=0});document.documentElement.addEventListener('mouseenter',function(){cd.style.opacity='';cr.style.opacity=''})}
 /* i18n */
 var lang='ar';try{lang=localStorage.getItem('lang')==='en'?'en':'ar'}catch(e){}
-var TITLE={ar:'محمود فايد | مراجع حسابات أول ومستشار زكوي وضريبي',en:'Mahmoud Fayed | Senior Auditor and Zakat & Tax Consultant'};
-var DICT={"3 سنوات و3 أشهر · الجيزة": "3 years 3 months · Giza", "4 سنوات": "4 years", "ACCA · يناير 2024": "ACCA · January 2024", "SOCPA · الدورة 3": "SOCPA · Session 3", "SOCPA · الدورة 4": "SOCPA · Session 4", "· مراجع حسابات ومستشار زكوي وضريبي": "· Senior Auditor & Zakat and Tax Consultant", "آراء الزوار": "Visitor Comments", "أحدث المنشورات": "Latest Posts", "أخبرني عن وضع شركتك وسأوضح لك الخطوات والأساس النظامي لكل منها.": "Tell me about your company and I will explain the steps and the regulatory basis for each.", "أخصائي ضريبة القيمة المضافة": "VAT Specialist", "أخصائي ضريبة القيمة المضافة · SOCPA": "VAT Specialist · SOCPA", "أعمل ضمن فريق مكتب مستند للاستشارات المهنية في الدمام، وهو مكتب يتمتع بخبرة تزيد على 17 عامًا.": "I work within the team of Mustahad Professional Consulting in Dammam, an office with more than 17 years of experience.", "أقدم استشارات زكوية وضريبية، مع تحقيق وفر زكوي وضريبي مشروع وفقًا للوائح والأنظمة ذات الصلة.": "I provide zakat and tax consulting, achieving legitimate zakat and tax savings in line with the relevant regulations and rules.", "أكتوبر 2019 – ديسمبر 2022": "Oct 2019 – Dec 2022", "أنظمة محاسبية ومنصات رفع إلكترونية تختصر الوقت وتقلل الأخطاء.": "Accounting systems and e-filing platforms that save time and reduce errors.", "أين عملت": "Where I Have Worked", "إجمالي الزوار:": "Total visitors:", "إرسال": "Send", "إرسال الرد": "Send reply", "إعداد ورفع إقرارات الزكاة وضريبة الدخل والقيمة المضافة والاستقطاع.": "Preparing and filing zakat, income tax, VAT and withholding tax returns.", "إعداد ورفع إقرارات الزكاة وضريبة الدخل، مع مراجعة الوعاء الزكوي والمعالجات الضريبية.": "Preparing and filing zakat and income tax returns, with review of the zakat base and tax treatments.", "إعداد ومراجعة الإقرارات الدورية والتأكد من سلامة المعالجة والمستندات.": "Preparing and reviewing periodic returns and verifying correct treatment and supporting documents.", "إقرار زكاة وضريبة دخل تم رفعه": "Zakat and income tax returns filed", "إقرار ضريبة استقطاع": "Withholding tax returns", "إقرار ضريبة قيمة مضافة": "VAT returns", "إلغاء": "Cancel", "إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية وإعداد الردود والمستندات المؤيدة.": "Completing many zakat, tax and customs audits and preparing responses and supporting documents.", "اترك تعليقك": "Leave a Comment", "احتساب ورفع إقرارات الاستقطاع على المدفوعات للمقيمين وغير المقيمين.": "Calculating and filing withholding tax returns on payments to residents and non-residents.", "احصل على استشارتك المجانية الآن": "Get your free consultation now", "اختبار الزمالة: الأنظمة": "Fellowship Exam: Law", "اختبار الزمالة: الزكاة والضريبة": "Fellowship Exam: Zakat and Tax", "اختبار الزمالة: بيئة الأعمال": "Fellowship Exam: Business Environment", "استخدام التقنية": "Use of Technology", "استشارات مهنية": "Professional Consulting", "استشارة مجانية": "Free Consultation", "استشارة مهنية مبنية على أدلة، لا على كلام عابر": "Professional advice built on evidence, not casual opinion", "اسم الشهادة": "Certificate name", "اسم المستند": "Document name", "اسمك": "Your name", "اضغط على أي شهادة لعرضها بالحجم الكامل. تم إخفاء الدرجات وبيانات الهوية حفاظًا على الخصوصية.": "Click any certificate to view it in full size. Scores and identity details are hidden for privacy.", "افتح الموقع على الخريطة": "Open location on map", "اكتب تعليقك": "Write your comment", "اكتب ردك": "Write your reply", "الاستشارات والوفر الزكوي والضريبي": "Consulting and Zakat & Tax Savings", "البريد الإلكتروني": "Email", "البريد:": "Email:", "التصنيف (اختر أو اكتب تصنيفًا جديدًا)": "Category (choose or type a new one)", "التصنيف (مثال: الزكاة، المحتوى المحلي)": "Category (e.g. Zakat, Local Content)", "التقارير وفق IFRS": "IFRS Reporting", "التقدير العام: جيد": "Overall grade: Good", "الجهة المانحة والتاريخ (اختياري)": "Issuer and date (optional)", "الخبرة": "Experience", "الخدمات": "Services", "الدقة والموثوقية في كل سجل مالي": "Accuracy and reliability in every financial record", "الدمام · المنطقة الشرقية · المملكة العربية السعودية": "Dammam · Eastern Province · Saudi Arabia", "الزكاة وضريبة الدخل": "Zakat and Income Tax", "الشهادات": "Certificates", "الشهادات المهنية": "Professional Certificates", "العنوان:": "Address:", "الفحوصات الزكوية والضريبية والجمركية": "Zakat, Tax and Customs Audits", "المحتوى المحلي والرقابة الداخلية": "Local Content and Internal Control", "المدونة": "Blog", "المعهد العقاري السعودي · أبريل 2026": "Saudi Real Estate Institute · April 2026", "المكتبة": "Library", "المكتبة المهنية": "Professional Library", "الملف (Excel أو PDF أو صورة أو ZIP أو أي صيغة، بأي حجم)": "File (Excel, PDF, image, ZIP or any format, any size)", "المنشور غير موجود.": "Post not found.", "المنشورات": "Posts", "الموضوع": "Subject", "الهيئة السعودية للمراجعين والمحاسبين (SOCPA) · 2024": "Saudi Organization for Chartered and Professional Accountants (SOCPA) · 2024", "بريد إضافي:": "Other email:", "بكالوريوس المحاسبة": "Bachelor of Accounting", "تحديث نظامي": "Regulatory Update", "تحميل": "Download", "تحميل المرفق": "Download attachment", "تسجيل خروج المالك": "Owner log out", "تطبيق المعايير الدولية للتقارير المالية، مدعومًا بدبلوم ACCA DipIFR.": "Applying International Financial Reporting Standards, backed by the ACCA DipIFR diploma.", "تم إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية": "Many zakat, tax and customs audits completed", "تم إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية.": "Completed many zakat, tax and customs audits.", "تنبيه ضريبي": "Tax Alert", "تواصل": "Contact", "تواصل معنا": "Contact Us", "توصيات موثقة بالأدلة والأسس النظامية، وليست آراء عامة.": "Recommendations documented with evidence and regulatory grounds, not general opinions.", "جاري التحميل…": "Loading…", "جامعة الزقازيق": "Zagazig University", "حذف": "Delete", "حذف المنشور": "Delete post", "حسابات المشاريع العقارية على الخارطة": "Off-Plan Real Estate Project Accounting", "خبر": "News", "خبرة في المحاسبة والتقارير الخاصة بمشاريع البيع على الخارطة ومتطلباتها النظامية.": "Experience in accounting and reporting for off-plan sale projects and their regulatory requirements.", "خبرة في متطلبات المحتوى المحلي، ومراجعة المخاطر وأنظمة الرقابة الداخلية.": "Experience in local content requirements, risk review and internal control systems.", "خبرة في ملفات المحتوى المحلي ومراجعة القوائم المالية.": "Experience in local content files and financial statement review.", "خبير حسابات المشاريع العقارية على الخارطة": "Off-Plan Real Estate Project Accounting Expert", "دبلوم ACCA في التقارير المالية الدولية": "ACCA Diploma in International Financial Reporting", "دخول": "Log in", "دخول المالك": "Owner log in", "دراسة الوضع الزكوي والضريبي وتحقيق وفر مشروع وفق اللوائح والأنظمة ذات الصلة.": "Studying the zakat and tax position and achieving legitimate savings under the relevant regulations.", "دوام كامل · الدمام": "Full-time · Dammam", "راسلني على واتساب": "Message me on WhatsApp", "رد": "Reply", "رفع الشهادة": "Upload certificate", "رفع المستند": "Upload document", "رفع ونشر الآن": "Upload and publish now", "رقم الهاتف": "Phone number", "سنوات خبرة في المراجعة": "Years of audit experience", "شاهد شهاداتي": "View my certificates", "شهادة أخصائي ضريبة القيمة المضافة من SOCPA": "SOCPA VAT Specialist certificate", "شهادة الموظف المثالي": "Employee of the Year Award", "شهادة خبرة": "Experience Letter", "صاحب الموقع": "Site owner", "صورة الغلاف (اختياري)": "Cover image (optional)", "ضريبة الاستقطاع": "Withholding Tax", "ضريبة القيمة المضافة": "Value Added Tax", "طريق الملك فيصل، حي الطبيشي، الدمام": "King Faisal Road, Al Tubayshi District, Dammam", "عنوان المنشور": "Post title", "فحص مستقل للحسابات والقوائم للتأكد من دقتها واكتمالها وموثوقيتها.": "Independent review of accounts and statements to confirm accuracy, completeness and reliability.", "فريق عمل متكامل": "Integrated Team", "فريق في مكتب مستند يغطي المراجعة والضرائب والزكاة والاستشارات الإدارية.": "A team at Mustahad covering audit, tax, zakat and management consulting.", "كل المستندات": "All documents", "كل المنشورات": "All posts", "كل رأي أقدمه مؤيَّد بمستند أو نص نظامي أو معيار معتمد: لوائح هيئة الزكاة والضريبة والجمارك، ومعايير IFRS والمعايير السعودية، وبيانات الشركة الفعلية. أوضح لك الأساس النظامي لكل توصية حتى تتخذ قرارك بثقة.": "Every opinion I give is backed by a document, a regulatory text or an approved standard: ZATCA regulations, IFRS and Saudi standards, and the company's actual data. I explain the regulatory basis for each recommendation so you can decide with confidence.", "كلمة المرور": "Password", "كن أول من يعلّق.": "Be the first to comment.", "كيف أخدم شركتك": "How I Serve Your Company", "لا تتردد في الحصول على استشارتك المجانية الآن": "Don't hesitate to get your free consultation now", "لا توجد مستندات بعد.": "No documents yet.", "لا توجد منشورات بعد.": "No posts yet.", "مؤسسة أبو السعود · 2021": "Abou El Soud Firm · 2021", "مؤسسة أبو السعود · أغسطس 2022": "Abou El Soud Firm · August 2022", "مؤسسة أبو السعود · الجيزة، مصر": "Abou El Soud Firm · Giza, Egypt", "مؤهلات معتمدة يمكنك الاطلاع عليها": "Accredited qualifications you can review", "متخصص في الزكاة، وضريبة الدخل، وضريبة القيمة المضافة، وحسابات المشاريع العقارية على الخارطة، مع مراجعة مستقلة وموثوقة للقوائم المالية تساعد الشركات على الالتزام بالمعايير الدولية واللوائح المحلية.": "Specialized in zakat, income tax, value added tax and off-plan real estate project accounting, with independent and reliable review of financial statements that helps companies comply with international standards and local regulations.", "متصفحون الآن:": "Online now:", "محاسب ومراجع مهني متخصص في مراجعة القوائم المالية وإعداد الإقرارات الزكوية والضريبية. أحلل البيانات المالية وأفحص العمليات المحاسبية وأتحقق من دقتها وأحدد المخاطر المحتملة، وأقدم للشركات توجيهًا عمليًا لتحسين الرقابة المالية وتعزيز الالتزام بالمعايير واللوائح.": "A professional accountant and auditor specialized in reviewing financial statements and preparing zakat and tax returns. I analyze financial data, examine accounting transactions and verify their accuracy, identify potential risks, and give companies practical guidance to improve financial control and strengthen compliance with standards and regulations.", "محمود فايد": "Mahmoud Fayed", "محمود فايد · مستند للاستشارات المهنية. جميع الحقوق محفوظة. ·": "Mahmoud Fayed · Mustahad Professional Consulting. All rights reserved. ·", "مراجع أول": "Senior Auditor", "مراجع حسابات أول ومستشار زكوي وضريبي": "Senior Auditor and Zakat & Tax Consultant", "مراجعة القوائم المالية": "Financial Statement Review", "مراجعة حسابات شركات عالمية مدرجة في البورصة المصرية.": "Auditing the accounts of international companies listed on the Egyptian Exchange.", "مرشح للزمالة السعودية · SOCPA": "Saudi Fellowship Candidate · SOCPA", "مرفق: PDF أو Excel أو أي ملف (اختياري)": "Attachment: PDF, Excel or any file (optional)", "مستند للاستشارات المهنية (شركة مراجعة) · الدمام، السعودية": "Mustahad Professional Consulting (audit firm) · Dammam, Saudi Arabia", "مستند للاستشارات المهنية - Mustahad Professional Services": "Mustahad Professional Services", "معاينة": "Preview", "مقال": "Article", "مكتب مستند يتمتع بخبرة تزيد على 17 عامًا في المراجعة والاستشارات المهنية.": "Mustahad has more than 17 years of experience in audit and professional consulting.", "ملف الشهادة (صورة أو PDF)": "Certificate file (image or PDF)", "ملفات جاهزة للتحميل تساعدك في احتساب الزكاة، ومتطلبات المحتوى المحلي، وغيرها من الأعمال المهنية.": "Ready-to-download files that help you calculate zakat, meet local content requirements and handle other professional work.", "مميزاتنا": "Our Strengths", "مهنية عالية ومتميزة": "Outstanding Professionalism", "نبذة": "About", "نبذة عني": "About Me", "نحن نسعد دائمًا بتواصلك": "We are always glad to hear from you", "نشر التعليق": "Post comment", "نص الرسالة": "Message", "نص المنشور (اترك سطرًا فارغًا بين الفقرات)": "Post text (leave a blank line between paragraphs)", "نقدم استشارات مهنية مالية وإدارية عالية الجودة تنشر الوعي والثقافة المالية لدى المستثمرين وأصحاب الأعمال.": "We provide high-quality financial and management consulting that spreads financial awareness and culture among investors and business owners.", "نماذج وأدوات ومستندات مساندة": "Templates, Tools and Supporting Documents", "واتساب:": "WhatsApp:", "وصف مختصر (اختياري)": "Short description (optional)", "← كل المنشورات": "← All posts"};
+var TITLE={ar:'محمود فايد | مدير مراجعة ومستشار زكوي وضريبي',en:'Mahmoud Fayed | Audit Manager and Zakat & Tax Consultant'};
+var DICT={"تقديم": "Move earlier", "تأخير": "Move later", "تعديل": "Edit", "استعادة الشهادات المخفية": "Restore hidden certificates", "3 سنوات و3 أشهر · الجيزة": "3 years 3 months · Giza", "4 سنوات": "4 years", "ACCA · يناير 2024": "ACCA · January 2024", "SOCPA · الدورة 3": "SOCPA · Session 3", "SOCPA · الدورة 4": "SOCPA · Session 4", "آراء الزوار": "Visitor Comments", "أحدث المنشورات": "Latest Posts", "أخبرني عن وضع شركتك وسأوضح لك الخطوات والأساس النظامي لكل منها.": "Tell me about your company and I will explain the steps and the regulatory basis for each.", "أخصائي ضريبة القيمة المضافة": "VAT Specialist", "أخصائي ضريبة القيمة المضافة · SOCPA": "VAT Specialist · SOCPA", "أعمل ضمن فريق مكتب مستند للاستشارات المهنية في الدمام، وهو مكتب يتمتع بخبرة تزيد على 17 عامًا.": "I work within the team of Mustahad Professional Consulting in Dammam, an office with more than 17 years of experience.", "أقدم استشارات زكوية وضريبية، مع تحقيق وفر زكوي وضريبي مشروع وفقًا للوائح والأنظمة ذات الصلة.": "I provide zakat and tax consulting, achieving legitimate zakat and tax savings in line with the relevant regulations and rules.", "أكتوبر 2019 – ديسمبر 2022": "Oct 2019 – Dec 2022", "أنظمة محاسبية ومنصات رفع إلكترونية تختصر الوقت وتقلل الأخطاء.": "Accounting systems and e-filing platforms that save time and reduce errors.", "أين عملت": "Where I Have Worked", "إجمالي الزوار:": "Total visitors:", "إرسال": "Send", "إرسال الرد": "Send reply", "إعداد ورفع إقرارات الزكاة وضريبة الدخل والقيمة المضافة والاستقطاع.": "Preparing and filing zakat, income tax, VAT and withholding tax returns.", "إعداد ورفع إقرارات الزكاة وضريبة الدخل، مع مراجعة الوعاء الزكوي والمعالجات الضريبية.": "Preparing and filing zakat and income tax returns, with review of the zakat base and tax treatments.", "إعداد ومراجعة الإقرارات الدورية والتأكد من سلامة المعالجة والمستندات.": "Preparing and reviewing periodic returns and verifying correct treatment and supporting documents.", "إقرار زكاة وضريبة دخل تم رفعه": "Zakat and income tax returns filed", "إقرار ضريبة استقطاع": "Withholding tax returns", "إقرار ضريبة قيمة مضافة": "VAT returns", "إلغاء": "Cancel", "إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية وإعداد الردود والمستندات المؤيدة.": "Completing many zakat, tax and customs audits and preparing responses and supporting documents.", "اترك تعليقك": "Leave a Comment", "احتساب ورفع إقرارات الاستقطاع على المدفوعات للمقيمين وغير المقيمين.": "Calculating and filing withholding tax returns on payments to residents and non-residents.", "احصل على استشارتك المجانية الآن": "Get your free consultation now", "اختبار الزمالة: الأنظمة": "Fellowship Exam: Law", "اختبار الزمالة: الزكاة والضريبة": "Fellowship Exam: Zakat and Tax", "اختبار الزمالة: بيئة الأعمال": "Fellowship Exam: Business Environment", "استخدام التقنية": "Use of Technology", "استشارات مهنية": "Professional Consulting", "استشارة مجانية": "Free Consultation", "استشارة مهنية مبنية على أدلة، لا على كلام عابر": "Professional advice built on evidence, not casual opinion", "اسم الشهادة": "Certificate name", "اسم المستند": "Document name", "اسمك": "Your name", "اضغط على أي شهادة لعرضها بالحجم الكامل. تم إخفاء الدرجات وبيانات الهوية حفاظًا على الخصوصية.": "Click any certificate to view it in full size. Scores and identity details are hidden for privacy.", "افتح الموقع على الخريطة": "Open location on map", "اكتب تعليقك": "Write your comment", "اكتب ردك": "Write your reply", "الاستشارات والوفر الزكوي والضريبي": "Consulting and Zakat & Tax Savings", "البريد الإلكتروني": "Email", "البريد:": "Email:", "التصنيف (اختر أو اكتب تصنيفًا جديدًا)": "Category (choose or type a new one)", "التصنيف (مثال: الزكاة، المحتوى المحلي)": "Category (e.g. Zakat, Local Content)", "التقارير وفق IFRS": "IFRS Reporting", "التقدير العام: جيد": "Overall grade: Good", "الجهة المانحة والتاريخ (اختياري)": "Issuer and date (optional)", "الخبرة": "Experience", "الخدمات": "Services", "الدقة والموثوقية في كل سجل مالي": "Accuracy and reliability in every financial record", "الدمام · المنطقة الشرقية · المملكة العربية السعودية": "Dammam · Eastern Province · Saudi Arabia", "الزكاة وضريبة الدخل": "Zakat and Income Tax", "الشهادات": "Certificates", "الشهادات المهنية": "Professional Certificates", "العنوان:": "Address:", "الفحوصات الزكوية والضريبية والجمركية": "Zakat, Tax and Customs Audits", "المحتوى المحلي والرقابة الداخلية": "Local Content and Internal Control", "المدونة": "Blog", "المعهد العقاري السعودي · أبريل 2026": "Saudi Real Estate Institute · April 2026", "المكتبة": "Library", "المكتبة المهنية": "Professional Library", "الملف (Excel أو PDF أو صورة أو ZIP أو أي صيغة، بأي حجم)": "File (Excel, PDF, image, ZIP or any format, any size)", "المنشور غير موجود.": "Post not found.", "المنشورات": "Posts", "الموضوع": "Subject", "الهيئة السعودية للمراجعين والمحاسبين (SOCPA) · 2024": "Saudi Organization for Chartered and Professional Accountants (SOCPA) · 2024", "بريد إضافي:": "Other email:", "بكالوريوس المحاسبة": "Bachelor of Accounting", "تحديث نظامي": "Regulatory Update", "تحميل": "Download", "تحميل المرفق": "Download attachment", "تسجيل خروج المالك": "Owner log out", "تطبيق المعايير الدولية للتقارير المالية، مدعومًا بدبلوم ACCA DipIFR.": "Applying International Financial Reporting Standards, backed by the ACCA DipIFR diploma.", "تم إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية": "Many zakat, tax and customs audits completed", "تم إنهاء العديد من الفحوصات الزكوية والضريبية والجمركية.": "Completed many zakat, tax and customs audits.", "تنبيه ضريبي": "Tax Alert", "تواصل": "Contact", "تواصل معنا": "Contact Us", "توصيات موثقة بالأدلة والأسس النظامية، وليست آراء عامة.": "Recommendations documented with evidence and regulatory grounds, not general opinions.", "جاري التحميل…": "Loading…", "جامعة الزقازيق": "Zagazig University", "حذف": "Delete", "حذف المنشور": "Delete post", "حسابات المشاريع العقارية على الخارطة": "Off-Plan Real Estate Project Accounting", "خبر": "News", "خبرة في المحاسبة والتقارير الخاصة بمشاريع البيع على الخارطة ومتطلباتها النظامية.": "Experience in accounting and reporting for off-plan sale projects and their regulatory requirements.", "خبرة في متطلبات المحتوى المحلي، ومراجعة المخاطر وأنظمة الرقابة الداخلية.": "Experience in local content requirements, risk review and internal control systems.", "خبرة في ملفات المحتوى المحلي ومراجعة القوائم المالية.": "Experience in local content files and financial statement review.", "خبير حسابات المشاريع العقارية على الخارطة": "Off-Plan Real Estate Project Accounting Expert", "دبلوم ACCA في التقارير المالية الدولية": "ACCA Diploma in International Financial Reporting", "دخول": "Log in", "دخول المالك": "Owner log in", "دراسة الوضع الزكوي والضريبي وتحقيق وفر مشروع وفق اللوائح والأنظمة ذات الصلة.": "Studying the zakat and tax position and achieving legitimate savings under the relevant regulations.", "دوام كامل · الدمام": "Full-time · Dammam", "راسلني على واتساب": "Message me on WhatsApp", "رد": "Reply", "رفع الشهادة": "Upload certificate", "رفع المستند": "Upload document", "رفع ونشر الآن": "Upload and publish now", "رقم الهاتف": "Phone number", "سنوات خبرة في المراجعة": "Years of audit experience", "شاهد شهاداتي": "View my certificates", "شهادة أخصائي ضريبة القيمة المضافة من SOCPA": "SOCPA VAT Specialist certificate", "شهادة الموظف المثالي": "Employee of the Year Award", "شهادة خبرة": "Experience Letter", "صاحب الموقع": "Site owner", "صورة الغلاف (اختياري)": "Cover image (optional)", "ضريبة الاستقطاع": "Withholding Tax", "ضريبة القيمة المضافة": "Value Added Tax", "طريق الملك فيصل، حي الطبيشي، الدمام": "King Faisal Road, Al Tubayshi District, Dammam", "عنوان المنشور": "Post title", "فحص مستقل للحسابات والقوائم للتأكد من دقتها واكتمالها وموثوقيتها.": "Independent review of accounts and statements to confirm accuracy, completeness and reliability.", "فريق عمل متكامل": "Integrated Team", "فريق في مكتب مستند يغطي المراجعة والضرائب والزكاة والاستشارات الإدارية.": "A team at Mustahad covering audit, tax, zakat and management consulting.", "كل المستندات": "All documents", "كل المنشورات": "All posts", "كل رأي أقدمه مؤيَّد بمستند أو نص نظامي أو معيار معتمد: لوائح هيئة الزكاة والضريبة والجمارك، ومعايير IFRS والمعايير السعودية، وبيانات الشركة الفعلية. أوضح لك الأساس النظامي لكل توصية حتى تتخذ قرارك بثقة.": "Every opinion I give is backed by a document, a regulatory text or an approved standard: ZATCA regulations, IFRS and Saudi standards, and the company's actual data. I explain the regulatory basis for each recommendation so you can decide with confidence.", "كلمة المرور": "Password", "كن أول من يعلّق.": "Be the first to comment.", "كيف أخدم شركتك": "How I Serve Your Company", "لا تتردد في الحصول على استشارتك المجانية الآن": "Don't hesitate to get your free consultation now", "لا توجد مستندات بعد.": "No documents yet.", "لا توجد منشورات بعد.": "No posts yet.", "مؤسسة أبو السعود · 2021": "Abou El Soud Firm · 2021", "مؤسسة أبو السعود · أغسطس 2022": "Abou El Soud Firm · August 2022", "مؤسسة أبو السعود · الجيزة، مصر": "Abou El Soud Firm · Giza, Egypt", "مؤهلات معتمدة يمكنك الاطلاع عليها": "Accredited qualifications you can review", "متخصص في الزكاة، وضريبة الدخل، وضريبة القيمة المضافة، وحسابات المشاريع العقارية على الخارطة، مع مراجعة مستقلة وموثوقة للقوائم المالية تساعد الشركات على الالتزام بالمعايير الدولية واللوائح المحلية.": "Specialized in zakat, income tax, value added tax and off-plan real estate project accounting, with independent and reliable review of financial statements that helps companies comply with international standards and local regulations.", "متصفحون الآن:": "Online now:", "محاسب ومراجع مهني متخصص في مراجعة القوائم المالية وإعداد الإقرارات الزكوية والضريبية. أحلل البيانات المالية وأفحص العمليات المحاسبية وأتحقق من دقتها وأحدد المخاطر المحتملة، وأقدم للشركات توجيهًا عمليًا لتحسين الرقابة المالية وتعزيز الالتزام بالمعايير واللوائح.": "A professional accountant and auditor specialized in reviewing financial statements and preparing zakat and tax returns. I analyze financial data, examine accounting transactions and verify their accuracy, identify potential risks, and give companies practical guidance to improve financial control and strengthen compliance with standards and regulations.", "محمود فايد": "Mahmoud Fayed", "محمود فايد · مستند للاستشارات المهنية. جميع الحقوق محفوظة. ·": "Mahmoud Fayed · Mustahad Professional Consulting. All rights reserved. ·", "مراجع أول": "Senior Auditor", "مدير مراجعة ومستشار زكوي وضريبي": "Audit Manager and Zakat & Tax Consultant", "مراجعة القوائم المالية": "Financial Statement Review", "مراجعة حسابات شركات عالمية مدرجة في البورصة المصرية.": "Auditing the accounts of international companies listed on the Egyptian Exchange.", "مرشح للزمالة السعودية · SOCPA": "Saudi Fellowship Candidate · SOCPA", "مرفق: PDF أو Excel أو أي ملف (اختياري)": "Attachment: PDF, Excel or any file (optional)", "مستند للاستشارات المهنية (شركة مراجعة) · الدمام، السعودية": "Mustahad Professional Consulting (audit firm) · Dammam, Saudi Arabia", "مستند للاستشارات المهنية - Mustahad Professional Services": "Mustahad Professional Services", "معاينة": "Preview", "مقال": "Article", "مكتب مستند يتمتع بخبرة تزيد على 17 عامًا في المراجعة والاستشارات المهنية.": "Mustahad has more than 17 years of experience in audit and professional consulting.", "ملف الشهادة (صورة أو PDF)": "Certificate file (image or PDF)", "ملفات جاهزة للتحميل تساعدك في احتساب الزكاة، ومتطلبات المحتوى المحلي، وغيرها من الأعمال المهنية.": "Ready-to-download files that help you calculate zakat, meet local content requirements and handle other professional work.", "مميزاتنا": "Our Strengths", "مهنية عالية ومتميزة": "Outstanding Professionalism", "نبذة": "About", "نبذة عني": "About Me", "نحن نسعد دائمًا بتواصلك": "We are always glad to hear from you", "نشر التعليق": "Post comment", "نص الرسالة": "Message", "نص المنشور (اترك سطرًا فارغًا بين الفقرات)": "Post text (leave a blank line between paragraphs)", "نقدم استشارات مهنية مالية وإدارية عالية الجودة تنشر الوعي والثقافة المالية لدى المستثمرين وأصحاب الأعمال.": "We provide high-quality financial and management consulting that spreads financial awareness and culture among investors and business owners.", "نماذج وأدوات ومستندات مساندة": "Templates, Tools and Supporting Documents", "واتساب:": "WhatsApp:", "وصف مختصر (اختياري)": "Short description (optional)", "← كل المنشورات": "← All posts", "· مدير مراجعة ومستشار زكوي وضريبي": "· Audit Manager & Zakat and Tax Consultant", "عرض كل التعليقات": "View all comments", "كل التعليقات": "All comments", "← رجوع": "← Back", "إغلاق": "Close", "ملء الشاشة": "Full screen", "معاينة المرفق": "Attachment preview", "موثّق ✓": "Verified ✓", "تسجيل الخروج": "Sign out", "سيظهر تعليقك باسمك وصورتك من Google مع علامة التوثيق.": "Your comment will appear with your Google name and photo and a verified badge.", "سجّل الدخول بحساب Google لإضافة تعليق موثّق.": "Sign in with Google to add a verified comment."};
 var orig=new Map();
 function tl(){if(!DICT)return;var en=lang==='en';
  if(!en){orig.forEach(function(v,n){n.nodeValue=v});orig.clear()}
@@ -518,7 +605,7 @@ function tl(){if(!DICT)return;var en=lang==='en';
   else if(o){e.setAttribute(at,o);e.removeAttribute('data-o-'+at)}})})}
 function setLang(l){lang=l;try{localStorage.setItem('lang',l)}catch(e){}
  var h=document.documentElement;h.lang=l;h.dir=l==='en'?'ltr':'rtl';$('#lang').textContent=l==='en'?'عربي':'EN';
- document.title=TITLE[l];tl();pdraw();fdraw();load();route()}
+ document.title=TITLE[l];tl();pdraw();fdraw();load();gui();route()}
 $('#lang').onclick=function(){setLang(lang==='en'?'ar':'en')};
 setLang(lang);
 /* visitors */
